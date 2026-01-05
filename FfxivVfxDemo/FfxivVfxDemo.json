@@ -1,0 +1,15 @@
+{
+  "Author": "Codex",
+  "Name": "FFXIV VFX Demo",
+  "Punchline": "Browse and preview local skill VFX.",
+  "Description": "Lists action entries and plays their effects locally for preview.",
+  "Tags": [
+    "vfx",
+    "demo",
+    "action"
+  ],
+  "InternalName": "FfxivVfxDemo",
+  "AssemblyName": "FfxivVfxDemo",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 14
+}
